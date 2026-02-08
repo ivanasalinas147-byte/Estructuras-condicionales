@@ -1,0 +1,25 @@
+
+// Erika Ivana Salinas Juarez
+// Ing. Tecnologias de la Informacion y Negocios Digitales
+// 00591111
+Algoritmo MayorDeTres
+    Escribir "Ingrese A:"
+    Leer A
+    Escribir "Ingrese B:"
+    Leer B
+    Escribir "Ingrese C:"
+    Leer C
+    
+    Si A > B Y A > C Entonces
+        Escribir "El mayor es: ", A
+    SiNo
+        Si B > C Entonces
+			
+     Escribir "El mayor es: ", B
+        SiNo
+            Escribir "El mayor es: ", C
+        FinSi
+    FinSi
+
+FinAlgoritmo
+
