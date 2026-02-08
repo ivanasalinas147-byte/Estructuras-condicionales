@@ -1,0 +1,17 @@
+// Erika Ivana Salinas Juarez
+// Ing. Tecnologias de la Informacion y Negocios Digitales
+// 00591111
+Algoritmo CalculoSalario
+	Escribir 'Ingrese el nombre del empleado:'
+	Leer nombre
+	Escribir 'Ingrese las horas trabajadas:'
+	Leer horas
+	Escribir 'Ingrese el precio pot hora:'
+	Leer precio_hora
+	Si horas<=40 Entonces
+		salario <- horas*precio-horas
+	SiNo
+		salario <- 40*precio_horas+(horas-40)*precio_horas*1.5
+	FinSi
+	Escribir 'Empleado: ', nombreEscribir, 'Salario total: $', salario
+FinAlgoritmo
